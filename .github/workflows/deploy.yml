@@ -20,4 +20,3 @@ jobs:
           script: |
             cd ~/new-project
             git pull origin main
-            sudo cp ~/new-project/index.html /var/www/html/index.html
