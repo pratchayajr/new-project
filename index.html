@@ -1,11 +1,83 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <title>Git Test Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Comic Sans MS', 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #ffdde1 0%, #ee9ca7 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            border-radius: 24px;
+            padding: 50px 40px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            max-width: 400px;
+        }
+
+        .emoji {
+            font-size: 60px;
+            margin-bottom: 10px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        h1 {
+            color: #ee6c8b;
+            font-size: 28px;
+            margin: 10px 0;
+        }
+
+        p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        button {
+            margin-top: 20px;
+            background: #ee6c8b;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        button:hover {
+            background: #d95a78;
+            transform: scale(1.05);
+        }
+    </style>
 </head>
 <body>
-  <h1>Hello, Git!</h1>
-  <p>This is a test file to check git commits and pushes.</p>
+    <div class="card">
+        <div class="emoji">🐣</div>
+        <h1>สวัสดีค่ะ / ครับ!</h1>
+        <p>ยินดีต้อนรับสู่เว็บไซต์แรกของฉัน<br>ที่สร้างด้วย Git + AWS EC2 🚀</p>
+        <button onclick="sayHi()">กดหน่อยสิ 👋</button>
+    </div>
+
+    <script>
+        function sayHi() {
+            alert("เย้! เว็บทำงานได้จริงแล้วนะ 🎉");
+        }
+    </script>
 </body>
 </html>
